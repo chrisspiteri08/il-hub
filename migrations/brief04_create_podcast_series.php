@@ -24,7 +24,7 @@ $shows = [
     ["Tkun 'l Hawn Għaddi",'PLnIJiL_SX8719WFCXHmczr8i6VWas244Q','podcast',"Mark Azzopardi jitkellem ma' nies, artisti u kantanti (RTK103)"],
     ["Ħalli f'idi",'PLnIJiL_SX872UcUds0I0PX94jJeSrlyJB','podcast','Diskussjoni dwar temi soċjali u personali'],
     ["Kif Wasalna s'Hawn",'PLLIdhNo8zwmI','podcast',"Intervisti dwar il-vjaġġ personali tal-mistednin"],
-    ['Cool Bro!','PLGaibLpafBzA','comedy','Taħdit u divertiment'],
+    ['Cool Bro!','PLGaibLpafBzA','lifestyle',"Stejjer mill-Bibbja, mirrakkonta b'mod sempliċi u modern (Newsbook / RTK103)."],
     ['Insibu l-Boxxla','PLBaAo8hR9h0k','podcast',"It-tagħlim soċjali Kattoliku u l-attwalità"],
     ['Attwalità','PLnIJiL_SX873ioWQYdqa94Uot2UVYmsEc','politics','Diskussjoni u intervisti politiċi (Newsbook/RTK)'],
     ['Trident Football Pod','PLLlDR71Zs8N8','sports','Diskussjoni u intervisti dwar il-futbol'],
